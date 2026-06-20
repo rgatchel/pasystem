@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>League PA Dashboard</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="topbar">
+  <div class="title">⚾ Octorara Little League PA Dashboard ⚾</div>
+
+
+  <div class="controls">
+    <label>Volume</label>
+    <input id="volume" type="range" min="0" max="1" step="0.05" value="0.8">
+    <button class="stop" onclick="stopSound()">🛑 STOP</button>
+
+    <button id="lockBtn" onclick="toggleFullscreen()">🔒 Full Screen</button>
+  </div>
+</header>
+
+<main class="dashboard">
+
+  <section>
+    <h2>🧢 Walk-Up Songs</h2>
+    <div id="walkups" class="grid walkups"></div>
+  </section>
+
+  <section>
+    <h2>📢 Announcements</h2>
+    <div id="announcements" class="grid"></div>
+  </section>
+
+  <section>
+    <h2>💰 Sponsors & Promo</h2>
+    <div id="promo" class="grid"></div>
+  </section>
+<section id="adminPanel" class="section hidden">
+
+<h2>🔐 Admin Mode</h2>
+
+<h3>Batting Order (Drag/Manual Entry)</h3>
+<textarea id="battingOrder" rows="6" style="width:100%">
+1, Player 1
+2, Player 2
+3, Player 3
+</textarea>
+
+<button onclick="saveBattingOrder()">Save Lineup</button>
+
+<hr>
+
+<h3>Inning Tracker (Home vs Away)</h3>
+
+<table class="inning-table">
+  <tr>
+    <th>Inning</th>
+    <th>Away Last Batter</th>
+    <th>Home Last Batter</th>
+  </tr>
+
+  <!-- 10 innings -->
+  <tr><td>1</td><td><input id="away1"></td><td><input id="home1"></td></tr>
+  <tr><td>2</td><td><input id="away2"></td><td><input id="home2"></td></tr>
+  <tr><td>3</td><td><input id="away3"></td><td><input id="home3"></td></tr>
+  <tr><td>4</td><td><input id="away4"></td><td><input id="home4"></td></tr>
+  <tr><td>5</td><td><input id="away5"></td><td><input id="home5"></td></tr>
+  <tr><td>6</td><td><input id="away6"></td><td><input id="home6"></td></tr>
+  <tr><td>7</td><td><input id="away7"></td><td><input id="home7"></td></tr>
+  <tr><td>8</td><td><input id="away8"></td><td><input id="home8"></td></tr>
+  <tr><td>9</td><td><input id="away9"></td><td><input id="home9"></td></tr>
+  <tr><td>10</td><td><input id="away10"></td><td><input id="home10"></td></tr>
+</table>
+
+
+</section>
+</main>
+
+<script src="app.js"></script>
+</body>
+</html>

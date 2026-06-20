@@ -1,0 +1,126 @@
+body {
+margin: 0;
+font-family: Arial, sans-serif;
+background: #0b0f19;
+color: white;
+}
+
+/* TOP BAR */
+.topbar {
+display: flex;
+justify-content: space-between;
+align-items: center;
+padding: 10px 15px;
+background: #111827;
+border-bottom: 1px solid #222;
+position: sticky;
+top: 0;
+z-index: 10;
+}
+
+.title {
+font-size: 60px;
+font-weight: bold;
+
+}
+
+/* CONTROLS */
+.controls {
+display: flex;
+gap: 10px;
+align-items: center;
+}
+
+input[type="range"] {
+width: 120px;
+}
+
+/* DASHBOARD LAYOUT */
+.dashboard {
+display: grid;
+grid-template-columns: 1fr;
+gap: 20px;
+padding: 15px;
+}
+
+/* SECTION CARDS */
+section {
+background: #111827;
+padding: 15px;
+border-radius: 12px;
+border: 1px solid #222;
+}
+
+h2 {
+margin-top: 0;
+margin-bottom: 10px;
+color: #d1d5db;
+}
+
+.inning-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+  font-size: 14px;
+}
+
+.inning-table th,
+.inning-table td {
+  border: 1px solid #333;
+  padding: 6px;
+  text-align: center;
+}
+
+.inning-table th {
+  background: #1f2937;
+  color: #e5e7eb;
+}
+
+.inning-table input {
+  width: 70px;
+  padding: 4px;
+  text-align: center;
+  border-radius: 4px;
+  border: none;
+}
+/* BUTTON GRID */
+.grid {
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+gap: 10px;
+}
+
+/* WALKUPS: BIGGER + SAFER SPACING */
+.walkups {
+grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+gap: 16px;
+}
+
+/* BUTTON STYLE = "DASHBOARD CARDS" */
+button {
+height: 85px;
+border-radius: 12px;
+border: none;
+font-size: 14px;
+font-weight: bold;
+color: white;
+cursor: pointer;
+transition: 0.1s;
+}
+
+button:active {
+transform: scale(0.97);
+}
+
+button:hover {
+filter: brightness(1.1);
+}
+
+/* STOP BUTTON */
+.stop {
+background: #b91c1c;
+padding: 8px 12px;
+}
+.hidden {
+  display: none;
+}
